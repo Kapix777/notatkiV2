@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@color/AliceBlue">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/notatki"
+        android:textSize="30dp"
+        android:textColor="@color/MediumBlue"/>
+    <ListView
+        android:id="@+id/listaView"
+        tools:layout_height="400dp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/dodaj_notatke"
+        android:textColor="@color/MediumBlue"/>
+    <EditText
+        android:id="@+id/temat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/temat"/>
+    <EditText
+        android:id="@+id/tresc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/tresc"/>
+    <Button
+        android:id="@+id/btn_dodaj"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tresc"
+        android:textColor="@color/MediumBlue"/>
+
+
+
+
+</LinearLayout>

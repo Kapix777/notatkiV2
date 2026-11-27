@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">notatki</string>
+    <string name="notatki">Notatki</string>
+    <string name="dodaj_notatke">Dodaj notatke</string>
+    <string name="dodaj">Dodaj</string>
+    <string name="temat">Temat notatki</string>
+    <string name="tresc">Treść notatki</string>
+
+</resources>
